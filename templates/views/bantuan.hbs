@@ -1,0 +1,45 @@
+{{>header}}
+
+<main class="page-content">
+    <h1>{{judul}}</h1>
+    <p>Temukan jawaban untuk pertanyaan yang sering diajukan (FAQ) di bawah ini.</p>
+
+    {{!-- Kontainer untuk semua pertanyaan FAQ --}}
+    <div class="faq-container">
+
+        {{!-- Pertanyaan A --}}
+        <details class="faq-item">
+            <summary>Halaman ini digunakan untuk apa?</summary>
+            <p>Halaman ini berisi jawaban atas pertanyaan umum (FAQ) seputar aplikasi InfoLangit. Anda bisa menemukan penjelasan tentang cara kerja aplikasi ini, teknologi yang digunakannya, dan istilah-istilah teknis terkait.</p>
+        </details>
+
+        {{!-- Pertanyaan B --}}
+        <details class="faq-item">
+            <summary>Apa itu API?</summary>
+            <p>API (Application Programming Interface) adalah perantara perangkat lunak yang memungkinkan dua aplikasi berbeda untuk 'berbicara' satu sama lain. Sederhananya, API adalah 'kurir' yang mengambil permintaan Anda (misal: 'Saya ingin info cuaca untuk Padang'), membawanya ke server, lalu mengantarkan kembali jawabannya (data cuaca) kepada Anda.</p>
+        </details>
+
+        {{!-- Pertanyaan C --}}
+        <details class="faq-item">
+            <summary>API apa yang digunakan dalam aplikasi ini?</summary>
+            <p>Aplikasi ini menggunakan tiga API utama:
+                <ul>
+                    <li><strong>Nominatim (OpenStreetMap):</strong> Untuk mengubah nama lokasi (misal: 'Padang') menjadi data koordinat geografis (lintang dan bujur).</li>
+                    <li><strong>Open-Meteo:</strong> Untuk mengambil data prakiraan cuaca berdasarkan koordinat yang didapat dari Nominatim.</li>
+                    <li><strong>Mediastack:</strong> Untuk mengambil artikel berita terkini yang ditampilkan di halaman 'Berita'.</li>
+                </ul>
+            </p>
+        </details>
+
+        {{!-- Pertanyaan D --}}
+        <details class="faq-item">
+            <summary>Salah satu pola arsitektur API adalah... (RESTful)</summary>
+            <p>Pola yang paling umum dan relevan untuk aplikasi ini adalah <strong>RESTful API</strong>.
+            <br><br>
+            REST (Representational State Transfer) adalah gaya arsitektur yang menggunakan protokol HTTP standar (seperti GET, POST, PUT, DELETE) untuk berkomunikasi. Saat Anda mengambil data cuaca dari Open-Meteo, Anda sebenarnya membuat permintaan <code>GET</code> ke sebuah URL spesifik. Server kemudian merespons dengan data (biasanya dalam format JSON), yang mewakili 'status' dari 'sumber daya' (data cuaca) yang Anda minta.</p>
+        </details>
+
+    </div>
+</main>
+
+{{>footer}}

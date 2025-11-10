@@ -1,0 +1,28 @@
+{{>header}}
+
+<main class="main-content">
+    <div class="content-text">
+        <h1>{{judul}}</h1>
+        <p>Dapatkan informasi cuaca terkini dan akurat untuk lokasi Anda secara real-time. Cukup masukkan nama kota dan biarkan kami yang bekerja.</p>
+
+        <form id="weather-form">
+            <input type="text" placeholder="Masukkan lokasi..." required>
+            <button class="btn" type="submit">Cari Cuaca</button>
+        </form>
+
+        {{!-- Tambahkan elemen-elemen baru ini untuk kotak hasil --}}
+        <div class="result-box" id="result-box-location">
+            <p id="message-1"></p>
+        </div>
+        <div class="result-box" id="result-box-forecast">
+            <p id="message-2"></p>
+        </div>
+        {{!-- Akhir penambahan elemen --}}
+
+    </div>
+    <div class="content-illustration">
+        <img src="/img/ikonCuaca.png">
+    </div>
+</main>
+
+{{>footer}}

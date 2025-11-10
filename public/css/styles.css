@@ -1,0 +1,546 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset dan Body Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #10062e, #1d0f4f);
+    color: #f0f0f0;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Header dan Navigasi */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 0;
+    animation: fadeInDown 1s ease-out;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #a855f7;
+}
+
+.main-nav a {
+    color: #e0e0e0;
+    text-decoration: none;
+    margin-left: 2.5rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover, .main-nav a.active {
+    color: #a855f7;
+}
+
+/* Konten Utama (Hero Section) */
+.main-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 0;
+    min-height: 70vh;
+}
+
+.content-text {
+    max-width: 50%;
+    animation: fadeInUp 1s ease-out;
+}
+
+.content-text h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 0 15px rgba(168, 85, 247, 0.4);
+}
+
+.content-text p {
+    font-size: 1.1rem;
+    margin-bottom: 2.5rem;
+    color: #c0c0c0;
+    max-width: 450px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    background: linear-gradient(90deg, #d834eb, #a855f7);
+    box-shadow: 0 5px 20px rgba(168, 85, 247, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(168, 85, 247, 0.6);
+}
+
+/* --- MULAI PENAMBAHAN KODE ---
+Styling untuk Form Pencarian Cuaca 
+*/
+
+#weather-form {
+    display: flex; /* Membuat input dan button sejajar */
+    gap: 15px; /* Jarak antara input dan button */
+    margin-top: 2.5rem; /* Memberi sedikit jarak dari paragraf di atasnya */
+    align-items: center; /* Menyelaraskan secara vertikal */
+}
+
+#weather-form input[type="text"] {
+    padding: 15px 20px; /* Menambah padding untuk tinggi dan lebar */
+    border: 1px solid #a855f7; /* Border ungu */
+    border-radius: 50px; /* Bentuk oval */
+    background-color: #2a1a4c; /* Warna latar belakang gelap */
+    color: #e0e0e0; /* Warna teks input */
+    font-size: 1.1rem; /* Ukuran font lebih besar */
+    width: 300px; /* Lebar spesifik untuk input */
+    transition: all 0.3s ease;
+    outline: none; /* Hilangkan outline default saat focus */
+}
+
+#weather-form input[type="text"]::placeholder {
+    color: #c0c0c0; /* Warna placeholder */
+}
+
+#weather-form input[type="text"]:focus {
+    border-color: #d834eb; /* Border lebih terang saat focus */
+    box-shadow: 0 0 10px rgba(216, 52, 235, 0.5); /* Efek shadow saat focus */
+}
+
+/* Modifikasi button agar serasi */
+#weather-form .btn {
+    padding: 15px 35px; /* Padding disesuaikan dengan input */
+    font-size: 1.1rem; /* Ukuran font button */
+    /* Hapus aturan .btn di atas jika Anda ingin ini HANYA berlaku di form */
+}
+
+/* --- AKHIR PENAMBAHAN KODE ---
+*/
+
+
+/* Placeholder untuk Ilustrasi */
+.content-illustration {
+    max-width: 45%;
+    animation: zoomIn 1s ease-out;
+}
+
+.content-illustration img {
+    width: 100%;
+    height: auto;
+}
+
+/* Halaman Lain (Tentang, Bantuan, dll.) */
+.page-content {
+    padding: 4rem 0;
+    animation: fadeInUp 1s ease-out;
+}
+
+.page-content h1 {
+     font-size: 2.5rem;
+     margin-bottom: 1.5rem;
+     border-bottom: 2px solid #a855f7;
+     padding-bottom: 0.5rem;
+     display: inline-block;
+}
+
+.page-content p, .page-content li {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #c0c0c0;
+}
+
+
+/* Footer */
+.main-footer {
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+    border-top: 1px solid #3a2a6b;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Animasi */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes zoomIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+/* Styling untuk Kotak Hasil */
+.result-box {
+    background-color: #2a1a4c; /* Warna latar belakang gelap seperti input */
+    border: 1px solid #a855f7; /* Border ungu */
+    border-radius: 15px; /* Sudut sedikit melengkung */
+    padding: 20px;
+    margin-top: 20px; /* Jarak antar kotak atau dari form */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: none; /* Sembunyikan secara default */
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+.result-box p {
+    margin: 0; /* Pastikan tidak ada margin tambahan dari tag p di dalamnya */
+    font-size: 1rem;
+    color: #e0e0e0; /* Pastikan teks di dalam kotak berwarna terang */
+}
+
+.content-illustration {
+    max-width: 45%;
+    animation: zoomIn 1s ease-out;
+}
+
+/* --- MULAI CSS HALAMAN BERITA --- */
+
+/* Grid untuk menampung kartu-kartu berita */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px; /* Jarak antar kotak */
+    margin-top: 2rem;
+}
+
+/* Ini adalah "kotak" untuk satu berita */
+.news-card {
+    background-color: #2a1a4c; /* Warna latar belakang gelap */
+    border: 1px solid #a855f7; /* Border ungu */
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column; /* Susun gambar di atas, konten di bawah */
+    overflow: hidden; /* Penting agar gambar tidak keluar dari border-radius */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-5px); /* Efek sedikit terangkat saat hover */
+    box-shadow: 0 8px 25px rgba(168, 85, 247, 0.3);
+}
+
+/* Gambar artikel (jika ada) */
+.news-card .news-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /* Memastikan gambar memenuhi area tanpa distorsi */
+}
+
+/* Konten di dalam kotak (judul, deskripsi, footer) */
+.news-card .news-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Memastikan konten mengisi sisa ruang */
+}
+
+.news-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    line-height: 1.4;
+}
+
+.news-card h3 a {
+    color: #f0f0f0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.news-card h3 a:hover {
+    color: #d834eb; /* Warna highlight ungu/pink */
+}
+
+.news-card .news-description {
+    font-size: 0.95rem;
+    color: #c0c0c0;
+    flex-grow: 1; /* Mendorong footer ke bagian bawah kartu */
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+/* Footer di dalam kotak (sumber & tanggal) */
+.news-card .news-footer {
+    border-top: 1px solid #3a2a6b;
+    padding-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #888;
+}
+
+/* --- MULAI CSS HALAMAN TENTANG (BARU - Versi Ungu) --- */
+
+/* Mendefinisikan warna aksen Ungu/Pink dari tema Anda */
+:root {
+    --accent-purple: #a855f7;
+    --accent-pink: #d834eb;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    padding: 2rem 0; /* Padding tambahan untuk halaman ini */
+}
+
+.about-text {
+    flex: 1; /* Ambil sisa ruang */
+    max-width: 550px;
+    animation: fadeInUp 1s ease-out; /* Animasi masuk */
+}
+
+.about-hello {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #c0c0c0;
+}
+
+/* Mengganti style H1 khusus di halaman ini */
+.about-text h1 {
+    font-size: 3.5rem;
+    color: var(--accent-purple); /* Warna nama jadi ungu */
+    margin-bottom: 1rem;
+    border-bottom: none; /* Hapus border default dari .page-content h1 */
+    padding-bottom: 0;
+    line-height: 1.2;
+}
+
+.about-description {
+    font-size: 1.1rem;
+    color: #c0c0c0;
+    margin-bottom: 2.5rem;
+    max-width: 500px;
+    line-height: 1.7;
+}
+
+/* Tombol 'Cek Cuaca' dengan style ungu (konsisten) */
+.about-btn {
+    /* Gunakan gradient yang sama dengan tombol di Home */
+    background: linear-gradient(90deg, var(--accent-pink), var(--accent-purple));
+    box-shadow: 0 5px 20px rgba(168, 85, 247, 0.4); /* Shadow ungu */
+    border-radius: 8px; /* Bentuk tombol kotak */
+    padding: 14px 35px;
+    font-weight: 600;
+}
+
+.about-btn:hover {
+    /* Gradient sedikit lebih gelap/terang saat hover */
+    background: linear-gradient(90deg, #c429d4, #913cde);
+    box-shadow: 0 8px 25px rgba(168, 85, 247, 0.6);
+    transform: translateY(-3px);
+}
+
+/* Bagian Social Media */
+.social-section {
+    margin-top: 3.5rem;
+}
+
+.social-section span {
+    font-size: 1rem;
+    color: #c0c0c0;
+    margin-bottom: 1rem;
+    display: block;
+    font-weight: 500;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-icon {
+    width: 45px;
+    height: 45px;
+    background-color: transparent;
+    border: 2px solid #4A5567; /* Warna border non-hover */
+    color: var(--accent-purple); /* Warna ikon jadi ungu */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+    transition: all 0.3s ease;
+}
+
+.social-icon img {
+    width: 20px; /* Ukuran ikon di dalam hexagon */
+    height: 20px;
+    /* Filter CSS untuk mengubah ikon (asumsi ikonnya hitam) menjadi ungu */
+    filter: invert(42%) sepia(87%) saturate(2227%) hue-rotate(241deg) brightness(97%) contrast(93%);
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: var(--accent-purple);
+    border-color: var(--accent-purple);
+}
+
+.social-icon:hover img {
+    filter: brightness(0) invert(1); /* Ubah ikon jadi putih saat hover */
+}
+
+
+/* Kolom Kanan: Gambar */
+.about-image {
+    flex-shrink: 0;
+    animation: zoomIn 1s ease-out; /* Animasi masuk */
+}
+
+.hexagon-wrapper {
+    width: 350px;
+    height: 400px; /* Sedikit lebih tinggi dari lebar untuk hexagon */
+    position: relative;
+    background-color: var(--accent-purple); /* Warna background hexagon */
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+}
+
+.hexagon-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.05); 
+}
+
+/* --- AKHIR CSS HALAMAN TENTANG --- */
+
+
+/* --- CSS RESPONSIVE (Pastikan ini ada di bawah) --- */
+@media (max-width: 900px) {
+    .about-container {
+        flex-direction: column-reverse; /* Balik urutan, gambar di atas */
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .about-text {
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* Pusatkan tombol dan sosmed */
+    }
+
+    .about-description {
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hexagon-wrapper {
+        width: 300px;
+        height: 345px;
+        margin-top: 1rem;
+    }
+
+    .about-text h1 {
+        font-size: 3rem; /* Kecilkan sedikit di mobile */
+    }
+}
+/* --- MULAI CSS HALAMAN BANTUAN (FAQ) --- */
+
+.faq-container {
+    margin-top: 2rem;
+    max-width: 800px; /* Batasi lebar agar mudah dibaca */
+}
+
+.faq-item {
+    background-color: #2a1a4c; /* Latar belakang gelap (konsisten) */
+    border: 1px solid #a855f7; /* Border ungu (konsisten) */
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    overflow: hidden; /* Agar rapi saat dibuka/ditutup */
+}
+
+.faq-item summary {
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 1.25rem 1.5rem;
+    cursor: pointer;
+    outline: none;
+    position: relative;
+    color: #f0f0f0; /* Teks pertanyaan warna putih */
+    transition: background-color 0.2s ease;
+}
+
+.faq-item summary:hover {
+    background-color: #3a2a6b; /* Warna hover sedikit lebih terang */
+}
+
+/* Panah toggle kustom di sebelah kanan */
+.faq-item summary::after {
+    content: '+'; /* Tanda plus saat tertutup */
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.75rem;
+    font-weight: 300;
+    position: absolute;
+    right: 1.5rem;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: transform 0.2s ease;
+    color: #a855f7;
+}
+
+/* Saat FAQ terbuka */
+.faq-item[open] {
+    border-color: #d834eb; /* Border highlight pink */
+}
+
+.faq-item[open] summary {
+    background-color: #3a2a6b;
+    color: #fff;
+}
+
+.faq-item[open] summary::after {
+    transform: translateY(-50%) rotate(45deg); /* Ubah + jadi x */
+    color: #d834eb;
+}
+
+/* Teks jawaban di dalam FAQ */
+.faq-item p, .faq-item ul {
+    padding: 0 1.5rem 1.25rem 1.5rem;
+    margin: 0;
+    color: #c0c0c0; /* Warna teks jawaban (abu-abu muda) */
+    line-height: 1.7;
+    border-top: 1px solid #3a2a6b; /* Garis pemisah */
+}
+
+.faq-item ul {
+    padding-left: 2.5rem; /* Indentasi untuk list */
+    padding-top: 1rem;
+}
+
+.faq-item li {
+    margin-bottom: 0.5rem;
+}

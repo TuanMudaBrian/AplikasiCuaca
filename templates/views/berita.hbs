@@ -1,0 +1,40 @@
+{{>header}}
+
+<main class="page-content">
+    <h1>{{judul}}</h1>
+
+    {{#if error}}
+        {{!-- Kotak khusus jika terjadi error --}}
+        <div class="result-box" style="display: block; background-color: #4d1515; border-color: #ff4d4d;">
+            <p style="color: #ffc2c2;"><strong>Terjadi Kesalahan:</strong> {{error}}</p>
+        </div>
+    {{else}}
+        {{!-- Grid untuk menampung semua kotak berita --}}
+        <div class="news-grid">
+            {{#each articles}}
+                {{!-- Ini adalah satu "kotak" untuk tiap berita --}}
+                <article class="news-card">
+                    {{#if this.image}}
+                        <img src="{{this.image}}" alt="{{this.title}}" class="news-image">
+                    {{/if}}
+                    
+                    <div class="news-content">
+                        <h3>
+                            <a href="{{this.url}}" target="_blank" rel="noopener noreferrer">{{this.title}}</a>
+                        </h3>
+                        <p class="news-description">{{this.description}}</p>
+                        
+                        <div class="news-footer">
+                            <span>{{this.source}}</span>
+                            {{!-- API Mediastack mengirim 'published_at' --}}
+                            <span>{{this.published_at}}</span>
+                        </div>
+                    </div>
+                </article>
+            {{/each}}
+        </div>
+    {{/if}}
+
+</main>
+
+{{>footer}}
